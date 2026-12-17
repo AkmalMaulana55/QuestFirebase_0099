@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "870524681935",
+    "project_id": "act-9-bf921",
+    "storage_bucket": "act-9-bf921.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:870524681935:android:7f1f3bf63818a9093dc1ba",
+        "android_client_info": {
+          "package_name": "com.example.act9"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYP3OV0WVH7_jHheIiCpzNF-dMMQ3TTmQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
