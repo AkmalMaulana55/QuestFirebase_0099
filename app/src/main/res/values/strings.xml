@@ -18,7 +18,7 @@
     <string name="yes">ya</string>
     <string name="retry">Retry</string>
     <string name="gagal">Gagal login</string>
-    <string name="loding">loading</string>
+    <string name="loading">loading</string>
     <string name="attention">Perhatian</string>
     <string name="tanya">Apakah yakin akan menghapus ini</string>
     <string name="deskripsi_no_item">tidak ada data siswa. Tap + untuk menambah data</string>
